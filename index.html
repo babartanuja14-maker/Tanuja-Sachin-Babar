@@ -1,0 +1,349 @@
+<!DOCTYPE html>
+<html>
+<head>
+
+<title>Tanuja Super Market</title>
+
+<style>
+
+body{
+margin:0;
+font-family:Arial;
+background:#f4f4f4;
+}
+
+/* HEADER */
+
+header{
+background:#27ae60;
+color:white;
+display:flex;
+justify-content:space-between;
+align-items:center;
+padding:15px 40px;
+}
+
+.logo{
+font-size:28px;
+font-weight:bold;
+}
+
+nav a{
+color:white;
+margin:15px;
+text-decoration:none;
+font-size:18px;
+}
+
+nav a:hover{
+color:yellow;
+}
+
+/* HERO */
+
+.hero{
+background:url("https://images.unsplash.com/photo-1604719312566-8912e9c8a213");
+background-size:cover;
+height:400px;
+display:flex;
+align-items:center;
+justify-content:center;
+color:white;
+font-size:40px;
+font-weight:bold;
+text-shadow:2px 2px 5px black;
+}
+
+/* PRODUCTS */
+
+.products{
+padding:40px;
+text-align:center;
+background:white;
+}
+
+.product-container{
+display:flex;
+flex-wrap:wrap;
+justify-content:center;
+gap:25px;
+}
+
+.card{
+width:220px;
+background:#fff;
+border-radius:10px;
+box-shadow:0 0 10px gray;
+padding:15px;
+transition:0.3s;
+}
+
+.card:hover{
+transform:scale(1.05);
+}
+
+.card img{
+width:100%;
+height:150px;
+}
+
+.price{
+color:#27ae60;
+font-weight:bold;
+}
+
+/* RATING */
+
+.rating{
+color:gold;
+font-size:18px;
+}
+
+/* BUTTON */
+
+button{
+background:#27ae60;
+color:white;
+border:none;
+padding:10px;
+margin-top:10px;
+cursor:pointer;
+border-radius:5px;
+}
+
+button:hover{
+background:#1e8449;
+}
+
+/* OFFER */
+
+.offer{
+background:#e74c3c;
+color:white;
+padding:30px;
+text-align:center;
+font-size:24px;
+}
+
+/* ABOUT */
+
+.about{
+padding:40px;
+text-align:center;
+}
+
+/* FEEDBACK */
+
+.feedback{
+background:white;
+padding:40px;
+text-align:center;
+}
+
+input,textarea{
+width:60%;
+padding:10px;
+margin:10px;
+}
+
+/* FOOTER */
+
+footer{
+background:#333;
+color:white;
+text-align:center;
+padding:15px;
+}
+
+</style>
+
+</head>
+
+<body>
+
+<header>
+
+<div class="logo">🛒 Tanuja Super Market</div>
+
+<nav>
+<a href="#">Home</a>
+<a href="#products">Products</a>
+<a href="#feedback">Feedback</a>
+<a href="#contact">Contact</a>
+</nav>
+
+</header>
+
+<div class="hero">
+Everything For Your Home
+</div>
+
+<section class="products" id="products">
+
+<h2>Popular Products</h2>
+
+<div class="product-container">
+
+<div class="card">
+
+<img src="https://images.unsplash.com/photo-1586201375761-83865001e31c">
+
+<h3>Rice</h3>
+
+<p class="price">₹60 / kg</p>
+
+<p class="rating">⭐⭐⭐⭐⭐</p>
+
+<button onclick="cart()">Add to Cart</button>
+
+</div>
+
+<div class="card">
+
+<img src="https://images.unsplash.com/photo-1604908176997-431df5c7c21d">
+
+<h3>Dal</h3>
+
+<p class="price">₹120 / kg</p>
+
+<p class="rating">⭐⭐⭐⭐⭐</p>
+
+<button onclick="cart()">Add to Cart</button>
+
+</div>
+
+<div class="card">
+
+<img src="https://images.unsplash.com/photo-1580910051074-3eb694886505">
+
+<h3>Groundnut</h3>
+
+<p class="price">₹90 / kg</p>
+
+<p class="rating">⭐⭐⭐⭐⭐</p>
+
+<button onclick="cart()">Add to Cart</button>
+
+</div>
+
+<div class="card">
+
+<img src="https://images.unsplash.com/photo-1588072432836-e10032774350">
+
+<h3>Notebook</h3>
+
+<p class="price">₹40</p>
+
+<p class="rating">⭐⭐⭐⭐⭐</p>
+
+<button onclick="cart()">Add to Cart</button>
+
+</div>
+
+<div class="card">
+
+<img src="https://images.unsplash.com/photo-1586075010923-2dd4570fb338">
+
+<h3>Pen</h3>
+
+<p class="price">₹10</p>
+
+<p class="rating">⭐⭐⭐⭐⭐</p>
+
+<button onclick="cart()">Add to Cart</button>
+
+</div>
+
+<div class="card">
+
+<img src="https://images.unsplash.com/photo-1615485290382-441e4d049cb5">
+
+<h3>Sugar</h3>
+
+<p class="price">₹45 / kg</p>
+
+<p class="rating">⭐⭐⭐⭐⭐</p>
+
+<button onclick="cart()">Add to Cart</button>
+
+</div>
+
+</div>
+
+</section>
+
+<div class="offer">
+🔥 Special Offer: Buy 2 Dal Packs Get 10% Discount 🔥
+</div>
+
+<section class="about">
+
+<h2>About Tanuja Super Market</h2>
+
+<p>
+Tanuja Super Market provides daily household products like
+rice, dal, peanuts, sugar, oil and stationery items such as
+notebooks and pens. We provide quality products at affordable
+prices for every family.
+</p>
+
+</section>
+
+<section class="feedback" id="feedback">
+
+<h2>Customer Feedback</h2>
+
+<input type="text" placeholder="Your Name"><br>
+
+<textarea placeholder="Write your feedback"></textarea><br>
+
+<button onclick="submitFeedback()">Submit</button>
+
+<h3>Customer Reviews</h3>
+
+<p>⭐⭐⭐⭐⭐ Very good quality products – Rahul</p>
+
+<p>⭐⭐⭐⭐⭐ Affordable price and good service – Sneha</p>
+
+<p>⭐⭐⭐⭐⭐ Best supermarket in our area – Amit</p>
+
+</section>
+
+<section id="contact" style="padding:40px;text-align:center;">
+
+<h2>Contact Us</h2>
+
+<input type="text" placeholder="Enter Name"><br>
+
+<input type="email" placeholder="Enter Email"><br>
+
+<textarea placeholder="Message"></textarea><br>
+
+<button onclick="msg()">Send Message</button>
+
+</section>
+
+<footer>
+
+© 2026 Tanuja Super Market | All Rights Reserved
+
+</footer>
+
+<script>
+
+function cart(){
+alert("Product added to cart");
+}
+
+function submitFeedback(){
+alert("Thank you for your feedback ⭐⭐⭐⭐⭐");
+}
+
+function msg(){
+alert("Message sent successfully");
+}
+
+</script>
+
+</body>
+</html>
